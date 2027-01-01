@@ -253,7 +253,7 @@ class ConnectManager(context: Context) {
             "incomingCapabilities" to Protocol.CAPABILITIES,
             "outgoingCapabilities" to Protocol.CAPABILITIES,
             "application" to "Mint Connect",
-            "version" to "0.1.3",
+            "version" to "0.1.4",
         )
         if (!target.isNullOrEmpty()) {
             body["targetDeviceId"] = target

@@ -93,7 +93,7 @@ object TlsTransport {
     private fun sslContext(identity: Identity, store: DeviceStore, expectedPeerId: String?): SSLContext {
         val random = SecureRandom()
         val password = CharArray(32) { ('A'.code + random.nextInt(26)).toChar() }
-        val keyStore = KeyStore.getInstance("JKS")
+        val keyStore = KeyStore.getInstance("PKCS12")
         keyStore.load(null, null)
         keyStore.setKeyEntry("mint-connect", identity.privateKey, password, arrayOf(identity.certificate))
         val keyManagers = KeyManagerFactory.getInstance(KeyManagerFactory.getDefaultAlgorithm())

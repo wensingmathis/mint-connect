@@ -1,3 +1,9 @@
+mint-connect (0.1.4) unstable; urgency=medium
+
+  * Remplacement du keystore JKS indisponible par PKCS12 sur Android.
+
+ -- Mint Connect Developers <noreply@mintconnect.local>  Fri, 01 Jan 2027 19:28:50 +0100
+
 mint-connect (0.1.3) unstable; urgency=medium
 
   * Correction de la génération de l'identité RSA sur Android.

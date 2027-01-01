@@ -1,4 +1,4 @@
-# Bilan des fonctionnalités — version 0.1.3
+# Bilan des fonctionnalités — version 0.1.4
 
 ## Opérationnel et testé localement
 
