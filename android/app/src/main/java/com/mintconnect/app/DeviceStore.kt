@@ -4,9 +4,6 @@ import com.mintconnect.app.protocol.Json
 import com.mintconnect.app.protocol.JsonObject
 import com.mintconnect.app.protocol.Protocol
 import java.io.File
-import java.nio.file.AtomicMoveNotSupportedException
-import java.nio.file.Files
-import java.nio.file.StandardCopyOption
 
 data class DeviceRecord(
     val deviceId: String,
@@ -166,6 +163,8 @@ internal fun writeJsonAtomic(path: File, value: Any?) {
     parent.setWritable(true, true)
     parent.setExecutable(true, true)
     val temporary = File.createTempFile(".mint-connect-", ".tmp", parent)
+    val backup = File(parent, ".${path.name}.bak")
+    var originalMoved = false
     try {
         temporary.writeText(Json.stringify(value), Charsets.UTF_8)
         temporary.setReadable(false, false)
@@ -173,14 +172,27 @@ internal fun writeJsonAtomic(path: File, value: Any?) {
         temporary.setExecutable(false, false)
         temporary.setReadable(true, true)
         temporary.setWritable(true, true)
-        try {
-            Files.move(
-                temporary.toPath(), path.toPath(),
-                StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING,
-            )
-        } catch (_: AtomicMoveNotSupportedException) {
-            Files.move(temporary.toPath(), path.toPath(), StandardCopyOption.REPLACE_EXISTING)
+        if (backup.exists() && !backup.delete()) {
+            throw IllegalStateException("impossible de préparer la sauvegarde de ${path.name}")
         }
+        if (path.exists()) {
+            if (!path.renameTo(backup)) {
+                throw IllegalStateException("impossible de sauvegarder ${path.name}")
+            }
+            originalMoved = true
+        }
+        try {
+            if (!temporary.renameTo(path)) {
+                temporary.copyTo(path, overwrite = true)
+            }
+        } catch (error: Exception) {
+            if (originalMoved && backup.exists()) {
+                if (path.exists()) path.delete()
+                backup.renameTo(path)
+            }
+            throw error
+        }
+        if (backup.exists()) backup.delete()
     } finally {
         if (temporary.exists()) temporary.delete()
     }

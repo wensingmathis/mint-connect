@@ -16,7 +16,6 @@ import java.security.KeyFactory
 import java.security.KeyPairGenerator
 import java.security.PrivateKey
 import java.security.SecureRandom
-import java.security.Security
 import java.security.cert.CertificateFactory
 import java.security.cert.X509Certificate
 import java.security.spec.PKCS8EncodedKeySpec
@@ -117,12 +116,13 @@ class IdentityManager(
         )
         identity
     } catch (error: Exception) {
-        throw IdentityException("impossible de générer l'identité RSA", error)
+        val detail = error.toString() + (error.cause?.let { " — cause : $it" } ?: "")
+        throw IdentityException("impossible de générer l'identité RSA ($detail)", error)
     }
 
-    private fun bouncyCastleProvider() = Security.getProvider("BC") ?: BouncyCastleProvider().also {
-        Security.addProvider(it)
-    }
+    // Android peut exposer un provider "BC" limité. Utiliser directement
+    // l'instance embarquée évite ce conflit lors de la signature X.509.
+    private fun bouncyCastleProvider() = BouncyCastleProvider()
 
     private fun writePem(file: File, label: String, der: ByteArray) {
         val encoded = Base64.getMimeEncoder(64, "\n".toByteArray()).encodeToString(der)
