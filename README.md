@@ -13,6 +13,8 @@ Mint Connect est une application locale, sans cloud, pour relier un téléphone 
 
 > **Statut :** version de développement 0.1.4 avec DEB et APK de test construits. Le profil réseau est `mintconnect.*` (profil 1), indépendant de KDE Connect. La compatibilité filaire avec KDE Connect/GSConnect n'est pas revendiquée. Les tests sur téléphone physique et l'installation sudo restent à exécuter sur une machine avec authentification.
 
+> **Création 100 % IA :** j’ai seulement fourni l’idée ; le code de ce projet a été créé entièrement par intelligence artificielle.
+
 ## Open source
 
 Les deux applications sont développées sous licence libre. Vous pouvez consulter le code, le signaler et proposer des améliorations dans ce dépôt :
