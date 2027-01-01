@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <rect x="4" y="4" width="120" height="120" rx="26" fill="#263238"/>
-  <rect x="24" y="18" width="80" height="92" rx="12" fill="#eceff1"/>
-  <rect x="31" y="27" width="66" height="66" rx="5" fill="#80cbc4"/>
-  <circle cx="64" cy="103" r="4" fill="#546e7a"/>
-  <path d="M43 60l12 12 30-30" fill="none" stroke="#00695c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Mint Connect — projet open source</title>
+  <circle cx="64" cy="64" r="60" fill="#69B53F"/>
+  <path d="M 25.68,27.92 L 36.08,28.13 L 36.08,81.12 L 37.71,84.38 L 40.76,87.44 L 44.43,89.07 L 83.57,89.07 L 87.24,87.44 L 90.29,84.38 L 91.92,80.71 L 91.92,48.10 L 90.70,46.06 L 88.05,44.23 L 83.97,44.23 L 80.51,47.69 L 80.31,77.66 L 69.50,77.45 L 69.50,47.69 L 66.04,44.23 L 61.96,44.23 L 59.92,45.45 L 58.09,48.10 L 58.09,77.45 L 47.69,77.66 L 47.49,48.51 L 47.90,45.66 L 50.75,40.36 L 55.85,35.67 L 60.33,34.04 L 63.59,33.63 L 67.67,34.04 L 70.93,35.26 L 74.60,38.11 L 81.94,34.04 L 85.61,33.63 L 89.68,34.04 L 94.17,35.67 L 95.80,36.89 L 100.48,42.39 L 102.11,46.47 L 102.52,49.73 L 102.11,82.34 L 101.30,83.16 L 100.89,86.01 L 98.04,90.90 L 92.94,96.00 L 85.20,99.26 L 81.53,99.67 L 42.39,99.26 L 37.91,97.63 L 33.02,94.37 L 27.92,88.05 L 26.29,84.38 L 25.48,79.49 Z" fill="#FFFFFF"/>
 </svg>

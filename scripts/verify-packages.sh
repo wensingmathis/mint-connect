@@ -5,6 +5,9 @@ SDK=${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}
 test -s "$ROOT/dist/mint-connect.deb"
 dpkg-deb --info "$ROOT/dist/mint-connect.deb" >/dev/null
 dpkg-deb --contents "$ROOT/dist/mint-connect.deb" | grep '/usr/bin/mint-connect' >/dev/null
+dpkg-deb --contents "$ROOT/dist/mint-connect.deb" | grep '/usr/share/applications/mint-connect.desktop' >/dev/null
+dpkg-deb --contents "$ROOT/dist/mint-connect.deb" | grep '/usr/share/icons/hicolor/scalable/apps/mint-connect.svg' >/dev/null
+dpkg-deb --contents "$ROOT/dist/mint-connect.deb" | grep '/usr/share/icons/hicolor/512x512/apps/mint-connect.png' >/dev/null
 test -s "$ROOT/dist/MintConnect.apk"
 if command -v aapt >/dev/null 2>&1; then
   AAPT=$(command -v aapt)

@@ -1,4 +1,4 @@
-# Bilan des fonctionnalités — version 0.1.0
+# Bilan des fonctionnalités — version 0.1.1
 
 ## Opérationnel et testé localement
 
@@ -43,6 +43,6 @@ sont pas déclarées opérationnelles sur un téléphone ou un lecteur réel :
 2. Exécuter `sudo apt install ./dist/mint-connect.deb` avec authentification.
 3. Tester un lecteur MPRIS réel, les notifications desktop et le pavé tactile.
 4. Produire une APK release signée avec une clé hors du dépôt.
-5. Publier le dépôt Git sur l’URL GitHub choisie par l’utilisateur.
+5. Obtenir l’accord explicite avant de rendre le dépôt GitHub public.
 6. Migrer l’appindicator vers l’API GLib recommandée et internationaliser les
    chaînes Android restantes (avertissements lint non bloquants).

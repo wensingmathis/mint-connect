@@ -30,7 +30,7 @@ class AndroidDeviceAdapter(context: Context) {
         )
         manager.createNotificationChannel(channel)
         val notification = Notification.Builder(appContext, "mintconnect.received")
-            .setSmallIcon(R.drawable.ic_launcher)
+            .setSmallIcon(R.drawable.ic_notification)
             .setContentTitle(title)
             .setContentText(text)
             .setStyle(Notification.BigTextStyle().bigText(text))

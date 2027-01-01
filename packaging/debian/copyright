@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: mint-connect
-Source: https://github.com/mintconnect/mint-connect
+Source: https://github.com/wensingmathis/mint-connect
 
 Files: *
 Copyright: 2027 Mint Connect Developers

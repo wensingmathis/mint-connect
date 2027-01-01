@@ -1,3 +1,10 @@
+mint-connect (0.1.1) unstable; urgency=medium
+
+  * Ajout du logo Mint Connect aux applications et au menu Linux Mint.
+  * Ajout des mentions open source et de la licence GNU GPLv3.
+
+ -- Mint Connect Developers <noreply@mintconnect.local>  Fri, 01 Jan 2027 18:34:50 +0100
+
 mint-connect (0.1.0) unstable; urgency=medium
 
   * Première version de développement du profil Mint Connect 1.

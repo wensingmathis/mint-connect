@@ -16,6 +16,9 @@ Compilation du DEB :
 sudo apt install ./dist/mint-connect.deb
 ```
 
+L'entrée **Mint Connect** et son logo sont alors disponibles dans le menu des
+applications de Cinnamon.
+
 ## Prérequis Android
 
 Installer JDK 17 et le Android SDK (plateforme 35, build-tools 35.0.0). Le script utilise `ANDROID_HOME` ou `ANDROID_SDK_ROOT`.

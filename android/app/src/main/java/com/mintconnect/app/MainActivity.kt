@@ -11,6 +11,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.BaseAdapter
 import android.widget.CheckBox
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ListView
 import android.widget.TextView
@@ -24,7 +25,17 @@ class MainActivity : ServiceActivity() {
         requestNotificationPermission()
 
         val root = Ui.column(this, 16)
-        root.addView(Ui.text(this, "Mint Connect", 26f, Ui.primary, true))
+        val titleRow = Ui.row(this)
+        titleRow.addView(
+            ImageView(this).apply {
+                setImageResource(R.drawable.ic_launcher)
+                contentDescription = "Logo Mint Connect"
+                scaleType = ImageView.ScaleType.FIT_CENTER
+            },
+            LinearLayout.LayoutParams(Ui.dp(this, 48), Ui.dp(this, 48)),
+        )
+        titleRow.addView(Ui.text(this, "Mint Connect", 26f, Ui.primary, true))
+        root.addView(titleRow)
         root.addView(
             Ui.text(
                 this,
@@ -32,6 +43,9 @@ class MainActivity : ServiceActivity() {
                 14f,
                 Ui.secondary,
             ),
+        )
+        root.addView(
+            Ui.text(this, "Projet open source — licence GNU GPLv3", 13f, Ui.secondary),
         )
         statusText = Ui.text(this, "Démarrage du service local…", 14f, Ui.secondary)
         root.addView(statusText)

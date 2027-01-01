@@ -1,13 +1,14 @@
 Package: mint-connect
-Version: 0.1.0
+Version: 0.1.1
 Section: utils
 Priority: optional
 Architecture: all
 Maintainer: Mint Connect Developers <noreply@mintconnect.local>
 Depends: python3 (>= 3.10), python3-gi, python3-cryptography, python3-openssl, openssl, gir1.2-gtk-3.0, gir1.2-ayatanaappindicator3-0.1, xdotool, pulseaudio-utils
 Suggests: playerctl, libnotify-bin
-Description: Connexions locales sécurisées Android et Linux Mint
+Description: Connexions locales sécurisées Android et Linux Mint — open source
  Mint Connect relie un téléphone Android à Linux Mint Cinnamon sans cloud.
  Interface GTK 3 légère, découverte locale, TLS mutuel et association par
- validation utilisateur. Aucun composant KDE Plasma n'est requis.
-Homepage: https://github.com/mintconnect/mint-connect
+ validation utilisateur. Projet open source sous licence GNU GPLv3.
+ Aucun composant KDE Plasma n'est requis.
+Homepage: https://github.com/wensingmathis/mint-connect

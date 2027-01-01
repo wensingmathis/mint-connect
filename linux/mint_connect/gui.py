@@ -22,7 +22,7 @@ class MintConnectWindow:
         self._updating_clipboard = False
         self.window = Gtk.Window(title="Mint Connect")
         self.window.set_default_size(720, 480)
-        self.window.set_icon_name("network-wireless")
+        self.window.set_icon_name("mint-connect")
         self.window.connect("delete-event", self._close)
         self.manager.add_listener(self._on_manager_event)
         self._build_ui()
@@ -33,7 +33,7 @@ class MintConnectWindow:
     def _build_ui(self) -> None:
         root = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         root.set_border_width(12)
-        header = Gtk.HeaderBar(title="Mint Connect", subtitle="Connexions locales sécurisées")
+        header = Gtk.HeaderBar(title="Mint Connect", subtitle="Connexions locales sécurisées · open source GPLv3")
         header.set_show_close_button(True)
         self.window.set_titlebar(header)
 
@@ -73,6 +73,7 @@ class MintConnectWindow:
             button.connect("clicked", lambda _button, a=action: self.manager.media_action(a, self.selected_id))
             media.pack_start(button, False, False, 0)
         root.pack_start(media, False, False, 0)
+        root.pack_start(Gtk.Label(label="Projet open source — licence GNU GPLv3", xalign=0), False, False, 0)
         self.window.add(root)
         self.window.show_all()
 
@@ -368,7 +369,7 @@ class MintConnectWindow:
             autostart.mkdir(parents=True, exist_ok=True)
             target.write_text(
                 "[Desktop Entry]\nType=Application\nName=Mint Connect\n"
-                "Exec=mint-connect --minimized\nX-GNOME-Autostart-enabled=true\n",
+                "Exec=mint-connect --minimized\nIcon=mint-connect\nX-GNOME-Autostart-enabled=true\n",
                 encoding="utf-8",
             )
         elif target.exists():
