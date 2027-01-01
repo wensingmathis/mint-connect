@@ -10,7 +10,7 @@ sudo apt install python3 python3-gi python3-cryptography python3-openssl \
 sudo apt install ./dist/mint-connect.deb
 ```
 
-Le paquet n'installe aucun composant KDE. L'entrée de menu et les icônes SVG/PNG
+Le paquet n'installe aucun composant KDE. L'entrée de menu et l'icône PNG
 du logo Mint Connect sont installées dans les répertoires XDG standards. Le
 démarrage automatique est contrôlé dans les paramètres de l'application.
 

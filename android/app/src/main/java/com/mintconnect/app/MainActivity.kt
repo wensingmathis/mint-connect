@@ -28,7 +28,7 @@ class MainActivity : ServiceActivity() {
         val titleRow = Ui.row(this)
         titleRow.addView(
             ImageView(this).apply {
-                setImageResource(R.drawable.ic_launcher)
+                setImageResource(R.mipmap.ic_launcher)
                 contentDescription = "Logo Mint Connect"
                 scaleType = ImageView.ScaleType.FIT_CENTER
             },

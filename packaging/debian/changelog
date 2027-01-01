@@ -1,3 +1,9 @@
+mint-connect (0.1.2) unstable; urgency=medium
+
+  * Correction du logo : utilisation de l’image complète du téléphone fournie.
+
+ -- Mint Connect Developers <noreply@mintconnect.local>  Fri, 01 Jan 2027 18:45:47 +0100
+
 mint-connect (0.1.1) unstable; urgency=medium
 
   * Ajout du logo Mint Connect aux applications et au menu Linux Mint.

@@ -6,7 +6,7 @@ STAGE=$(mktemp -d "${TMPDIR:-/tmp}/mint-connect-deb.XXXXXX")
 trap 'rm -rf "$STAGE"' EXIT INT TERM
 mkdir -p "$DIST" "$STAGE/DEBIAN" \
   "$STAGE/usr/bin" "$STAGE/usr/lib/mint-connect" \
-  "$STAGE/usr/share/applications" "$STAGE/usr/share/icons/hicolor/scalable/apps" \
+  "$STAGE/usr/share/applications" \
   "$STAGE/usr/share/icons/hicolor/512x512/apps" "$STAGE/usr/share/doc/mint-connect" \
   "$STAGE/usr/share/doc/mint-connect/resources"
 cp -a "$ROOT/linux/mint_connect" "$STAGE/usr/lib/mint-connect/"
@@ -18,8 +18,7 @@ PYTHONPATH=/usr/lib/mint-connect${PYTHONPATH:+:$PYTHONPATH} exec /usr/bin/python
 EOF
 chmod 755 "$STAGE/usr/bin/mint-connect"
 cp "$ROOT/packaging/mint-connect.desktop" "$STAGE/usr/share/applications/"
-cp "$ROOT/resources/mint-connect.svg" "$STAGE/usr/share/icons/hicolor/scalable/apps/mint-connect.svg"
-cp "$ROOT/resources/mint-connect.png" "$STAGE/usr/share/icons/hicolor/512x512/apps/mint-connect.png"
+cp "$ROOT/resources/mint-connect-icon.png" "$STAGE/usr/share/icons/hicolor/512x512/apps/mint-connect.png"
 cp "$ROOT/README.md" "$STAGE/usr/share/doc/mint-connect/README.md"
 cp "$ROOT/resources/mint-connect.png" "$STAGE/usr/share/doc/mint-connect/resources/mint-connect.png"
 cp "$ROOT/docs/INSTALL.md" "$STAGE/usr/share/doc/mint-connect/INSTALL.md"

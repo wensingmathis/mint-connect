@@ -130,7 +130,7 @@ class ConnectService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
         val notification = Notification.Builder(this, "mintconnect.service")
-            .setSmallIcon(R.drawable.ic_notification)
+            .setSmallIcon(R.mipmap.ic_launcher)
             .setContentTitle("Mint Connect")
             .setContentText("Découverte et connexions locale actives")
             .setContentIntent(open)
