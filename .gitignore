@@ -30,3 +30,7 @@ android/.gradle/
 *.keystore
 *.log
 .DS_Store
+
+# Les deux artefacts de démonstration sont inclus sur GitHub à la demande.
+!dist/mint-connect.deb
+!dist/MintConnect.apk

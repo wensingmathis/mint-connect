@@ -15,7 +15,7 @@ sudo apt install ./dist/mint-connect.deb
 adb install -r dist/MintConnect.apk
 ```
 
-Les instructions détaillées, les dépendances et les limites de test sont dans [docs/INSTALL.md](docs/INSTALL.md).
+Les instructions détaillées, les dépendances et les limites de test sont dans [docs/INSTALL.md](docs/INSTALL.md). Le bilan des fonctions est dans [docs/FEATURES.md](docs/FEATURES.md) et la matrice de tests dans [docs/TESTING.md](docs/TESTING.md). Les deux binaires de démonstration sont inclus dans `dist/`.
 
 ## Développement
 
