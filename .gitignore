@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/*
+!dist/README.md
+.kotlin/
+
+# Android/Gradle
+.gradle/
+local.properties
+*.apk
+*.aab
+android/app/build/
+android/build/
+android/.gradle/
+
+# Packaging and local secrets
+*.deb
+*.jar
+!android/gradle/wrapper/gradle-wrapper.jar
+*.key
+*.crt
+*.pem
+*.p12
+*.jks
+*.keystore
+*.log
+.DS_Store

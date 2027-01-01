@@ -1,0 +1,7 @@
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+.cxx/
+.externalNativeBuild/

@@ -1,0 +1,15 @@
+Mint Connect — notices
+
+Copyright 2027 Mint Connect Developers.
+Code source original publié sous GNU GPL version 3 ou ultérieure ; voir LICENSE.
+
+Les projets KDE Connect, KDE Connect Android, GSConnect et kdeconnect-meta ont
+été consultés pour leur architecture, leurs concepts de plugins et la
+documentation de leur protocole. Leur licence est GPL-2.0-or-later. Aucun
+fichier source de ces projets n'a été copié. Le profil réseau livré est
+indépendant et utilise les types mintconnect.* ; il n'est pas compatible
+filaire avec KDE Connect/GSConnect dans cette version.
+
+Les icônes et l'interface sont des créations originales du projet. Les noms
+KDE, GSConnect et Linux Mint appartiennent à leurs titulaires respectifs ;
+cette mention ne constitue pas une affiliation ou un endossement.

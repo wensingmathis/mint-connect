@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Mint Connect
+Comment=Connexions locales Android et Linux Mint
+Exec=mint-connect
+Icon=mint-connect
+Terminal=false
+Categories=Utility;
+Keywords=Android;connect;local;TLS;
+StartupNotify=true
